@@ -1,0 +1,13 @@
+- name: task level variables
+  hosts: local
+  connection: local
+  vars:
+    course: "DevOps with AWS"
+    duration: "6 weeks"
+    trainer: "Kavali Hemalatha"
+  tasks:
+    - name: Print course details
+      vars:
+        course: "DevOps with Ansible"
+      ansible.builtin.debug:
+        msg: "Course: {{ course }}, Duration: {{ duration }}, Trainer: {{ trainer }}"  
