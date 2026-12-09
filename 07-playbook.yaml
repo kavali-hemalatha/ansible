@@ -1,0 +1,14 @@
+- name: please enter username and password
+  hosts: local
+  connection: local
+  vars_prompt:
+    - name: "username"
+      prompt: "Enter your username"
+      private: fasle
+    - name: "password"
+      prompt: "Enter your password"
+      private: true
+  tasks:
+    - name: print the username and password
+      ansible.builtin.debug:
+        msg: "Username: {{ username }}, Password: {{ password }}"
