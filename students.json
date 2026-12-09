@@ -1,0 +1,42 @@
+{
+    "Student1": {
+        "Name": "Hemalatha",
+        "Age": 25,
+        "Gender": "Female",
+        "Course": "DevOps",
+        "Addresses": {
+            "Address1": {
+                "HouseNo": "123",
+                "Street": "Main Street",
+                "City": "Hyderabad",
+                "State": "Telangana",
+                "ZipCode": "500001"
+            },
+            "Address2": {
+                "HouseNo": "456",
+                "Street": "Second Street",
+                "City": "Bangalore",
+                "State": "Karnataka",
+                "ZipCode": "560001"
+            }
+        }
+    },
+    "Student2": {
+        "Name": "Meghana",
+        "Age": 28,
+        "Gender": "Female",
+        "Course": "DevOps"
+    },
+    "Student3": {
+        "Name": "PruthviRaj",
+        "Age": 22,
+        "Gender": "Male",
+        "Course": "DevOps"
+    },
+    "Student4": {
+        "Name": "Chinna",
+        "Age": 30,
+        "Gender": "Female",
+        "Course": "DevOps"
+    }
+}

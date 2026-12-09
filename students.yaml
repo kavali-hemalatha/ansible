@@ -1,0 +1,33 @@
+- name: Kavali Hemalatha
+  email: kavali.hemalatha@example.com
+  DOB: 1990-05-15
+  Mobile: +91-9876543210
+  Address:
+   - street: 123 Main Street
+     city: Hyderabad
+     state: Telangana
+     postal_code: 500001
+     country: India
+
+   - street: 456 Park Avenue
+     city: Bangalore
+     state: Karnataka
+     postal_code: 560001
+     country: India
+
+- name: John Doe
+  email: john.doe@example.com
+  DOB: 1985-10-10
+  Mobile: +91-9876543211
+  Address:
+   - street: 789 Oak Street
+     city: Chennai
+     state: Tamil Nadu
+     postal_code: 600001
+     country: India
+
+   - street: 101 Pine Avenue
+     city: Pune
+     state: Maharashtra
+     postal_code: 411001
+     country: India  

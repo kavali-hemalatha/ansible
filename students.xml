@@ -1,0 +1,42 @@
+<!-- student Object -->
+
+<students>
+    <student>
+        <name>Hemalatha</name>
+        <age>25</age>
+        <gender>Female</gender>
+        <city>Hyderabad</city>
+        <Addresses>
+            <permanentAddress>
+                <Street>123 Main St</Street>
+                <City>Hyderabad</City>
+                <State>Telangana</State>
+                <ZipCode>500001</ZipCode>
+            </permanentAddress>
+            <currentAddress>
+                <Street>456 Elm St</Street>
+                <City>Bangalore</City>
+                <State>Karnataka</State>
+                <ZipCode>560001</ZipCode>
+            </currentAddress>
+        </Addresses>
+    </student>
+    <student>
+        <name>Meghana</name>
+        <age>28</age>
+        <gender>Female</gender>
+        <city>Bangalore</city>
+    </student>
+    <student>
+        <name>PruthviRaj</name>
+        <age>22</age>
+        <gender>Male</gender>
+        <city>Mumbai</city>
+    </student>
+    <student>
+        <name>Chinna</name>
+        <age>30</age>
+        <gender>Female</gender>
+        <city>Delhi</city>
+    </student>
+    <!-- Add more student entries as needed -->
