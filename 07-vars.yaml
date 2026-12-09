@@ -4,7 +4,7 @@
   vars_prompt:
     - name: "username"
       prompt: "Enter your username"
-      private: fasle
+      private: false
     - name: "password"
       prompt: "Enter your password"
       private: true
