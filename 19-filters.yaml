@@ -58,5 +58,5 @@
          msg: "{{ course | lower }}"
 
     - name: check ipv4
-      amsible.builtin.debug:
+      ansible.builtin.debug:
         msg: "{{ myIP | ansible.utils.ipv4 }}"        
