@@ -13,7 +13,7 @@
       - "Ansible"
       - "Docker"
       - "Kubernetes"
-      - "Terraform
+      - "Terraform"
       - "Jenkins"
       - "Git"
   tasks:
