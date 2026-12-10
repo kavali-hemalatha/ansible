@@ -14,7 +14,7 @@
     - name: shell module test
       #ansible.builtin.command:
       ansible.builtin.shell: 
-        cmd: "date > /tmp/date.txt"
+        cmd: "ls -lrt > files.txt"
       register: shell_output
 
     - name: print shell output
