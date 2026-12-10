@@ -1,0 +1,10 @@
+- name: checck a number less than 1
+  hosts: local
+  connection: local
+  vars:
+    Number_of_sessions: 7
+  tasks:
+  - name: is ansible more then 5 sessions
+    ansible.builtin.debug:
+      msg: "Ansible has more than 5 sessions"
+    when: Number_of_sessions > 5  
