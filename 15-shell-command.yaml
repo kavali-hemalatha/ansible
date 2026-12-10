@@ -9,4 +9,13 @@
 
     - name: print command output
       ansible.builtin.debug:
-         msg: "{{ command_output }}"  
+         msg: "{{ command_output }}"
+
+    - name: shell module test
+      ansible.builtin.shell:
+        cmd: "ls -l /tmp"
+      register: shell_output
+
+    - name: print shell output
+      ansible.builtin.debug:
+        msg: "{{ shell_output }}"
