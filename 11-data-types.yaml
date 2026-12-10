@@ -10,20 +10,20 @@
       course: "DevOps with AWS"
       months: 4
     topics:
-      - "Ansible"
-      - "Docker"
-      - "Kubernetes"
-      - "Terraform"
-      - "Jenkins"
-      - "Git"
+      - Ansible
+      - Docker
+      - Kubernetes
+      - Terraform
+      - Jenkins
+      - Git
   tasks:
    - name: print data types
       ansible.builtin.debug:
-          msg: 
-            - "Program: {{ program }}"
-            - "Duration: {{ duration }}"
-            - "Is Live: {{ is_live }}"
-            - "Trainer: {{ details.trainer }}"
-            - "Course: {{ details.course }}"
-            - "Months: {{ details.months }}"
-            - "Topics: {{ topics}}"
+          msg: |
+            Program: {{ program }}
+            Duration: {{ duration }}
+            Is Live: {{ is_live }}
+            Trainer: {{ details.trainer }}
+            Course: {{ details.course }}
+            Months: {{ details.months }}
+            Topics: {{ topics}}
