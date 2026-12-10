@@ -17,7 +17,7 @@
       - "Jenkins"
       - "Git"
   tasks:
-   - name: print variables
+   - name: print data types
       ansible.builtin.debug:
           msg: 
             - "Program: {{ program }}"
@@ -26,4 +26,4 @@
             - "Trainer: {{ details.trainer }}"
             - "Course: {{ details.course }}"
             - "Months: {{ details.months }}"
-            - "Topics: {{ topics | join(', ') }}"
+            - "Topics: {{ topics}}"
