@@ -1,0 +1,8 @@
+- name: ansiblecommand vs shell command
+  hosts: local
+  connection: lcal
+  tasks:
+    - name: command module test
+      ansible.builtin.command:
+        cmd: "ls -l /tmp"
+      register: command_output
