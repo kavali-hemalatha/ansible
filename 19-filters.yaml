@@ -4,6 +4,7 @@
   vars:
     topics: linux, shell, ansible, terraform
     course: "Devops with Ansible"
+    myIP: "456.678.78.543"
     tagsmap:
       name: ansible
       project: roboshop
@@ -54,4 +55,8 @@
 
     - name: convert to lower
       ansible.builtin.debug:
-         msg: "{{ course | lower }}"     
+         msg: "{{ course | lower }}"
+
+    - name: check ipv4
+      amsible.builtin.debug:
+        msg: "{{ myIP | ansible.utils.ipv4 }}"        
