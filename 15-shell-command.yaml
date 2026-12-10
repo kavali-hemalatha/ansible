@@ -12,7 +12,8 @@
          msg: "{{ command_output }}"
 
     - name: shell module test
-      ansible.builtin.command:
+      #ansible.builtin.command:
+       ansible.builtin.shell: 
         cmd: "date > /tmp/date.txt"
       register: shell_output
 
