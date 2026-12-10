@@ -4,7 +4,7 @@
   vars:
     name: "Ansible from PLAY"
   vars_files:
-    - courese.yaml
+    - course.yaml
   vars_prompt:
     - name: NAME
       prompt: "Enter your name"
