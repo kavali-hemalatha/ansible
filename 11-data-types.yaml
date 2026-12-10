@@ -1,0 +1,29 @@
+- name: demo on data types
+  hosts: local
+  connection: local
+  vars:
+    program: "Devsecops with AWS"
+    duration: 140
+    is_live: true
+    details:
+      trainer: "Kavali Hemalatha"
+      course: "DevOps with AWS"
+      months: 4
+    topics:
+      - "Ansible"
+      - "Docker"
+      - "Kubernetes"
+      - "Terraform
+      - "Jenkins"
+      - "Git"
+  tasks:
+   - name: print variables
+      ansible.builtin.debug:
+          msg: 
+            - "Program: {{ program }}"
+            - "Duration: {{ duration }}"
+            - "Is Live: {{ is_live }}"
+            - "Trainer: {{ details.trainer }}"
+            - "Course: {{ details.course }}"
+            - "Months: {{ details.months }}"
+            - "Topics: {{ topics | join(', ') }}"
