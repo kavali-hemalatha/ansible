@@ -1,0 +1,11 @@
+- name: demo on loops
+  hosts: local
+  connection: local
+  tasks:
+    - name: print names
+      ansible.builtin.debug:
+        msg: "HI {{ item }} welcome to ansible"  # Here item is reserved word in ansible which is used to iterate the loop #
+      loop:
+        - Kavali
+        - Hemalatha
+        - Chinna
