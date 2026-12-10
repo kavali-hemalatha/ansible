@@ -4,7 +4,7 @@
   vars:
     topics: linux, shell, ansible, terraform
     course: "Devops with Ansible"
-    myIP: "456.678.78.543"
+    myIP: "45.67.78.53"
     tagsmap:
       name: ansible
       project: roboshop
