@@ -1,6 +1,6 @@
 - name: ansiblecommand vs shell command
   hosts: local
-  connection: lcal
+  connection: local
   tasks:
     - name: command module test
       ansible.builtin.command:
